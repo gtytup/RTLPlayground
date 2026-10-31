@@ -20,6 +20,12 @@
     work, and the fitted T25S40 cannot be read in DIO mode on this board, so the
     target selects single-IO flash reads (`flash_sio`). New machine target
     `MACHINE_2G5F4_10G2_V1_01`, see `doc/devices/2G5F4_10G2_V1.01.md`.
+  - Support the Sirivision SR-S25G2206F, a second product on the S25G2206FP
+    V1.1 PCB (`S25G2206FP V1.1` silkscreen): RTL8372 (non-N), 4x2.5G + 2xSFP+,
+    2 MB flash. Same board as the YuanLey YS25-0402M, only the RJ45 LEDs are wired
+    the other way round (function 0 drives the left yellow link/activity LED,
+    function 2 the right green 2.5G LED), so it gets its own PCB file. New machine
+    target `SIRIVISION_SR-S25G2206F_V1_1`, see `doc/devices/S25G2206FP_V1.1.md`.
 
 - Web UI
   - Compress the embedded assets (minify + gzip) and switch to a single-page layout. #315

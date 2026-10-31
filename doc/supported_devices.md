@@ -63,6 +63,7 @@ The following devices have been tested and are fully working:
 | SICSOLINK| SL-G0402F       | No      | [PCB-K0402W-V3.0](devices/PCB-K0402W-V3.0.md)                                         |       | 4 + 2 |
 | Sirivision | SR-S25G2109F  | Yes     | [S25G1109FP V1.3](devices/S25G1109FP_V1.3.md)                                         | 2M    | 8 + 1 |
 | Sirivision | SR-S25G2206F  | No      | [SR-S25G2206F-N-V1.2](devices/SR-S25G2206F-N-V1.2.md)                                 | 2M    | 4 + 2 |
+| Sirivision | SR-S25G2206F    | Yes     | [S25G2206FP V1.1](devices/S25G2206FP_V1.1.md)                                         | 2M    | 4 + 2 |
 | Sodola   | SGT0108S        | Yes     | [25GF_10G_V1.03](devices/25GF_10G_V1.03.md)                                           | 0.5M  | 8 + 1 |
 | Sodola   | SL-SWTG124AS-D  | Yes     | [PCB-SWTG024AS-V2.0-17452](devices/PCB-SWTG024AS-V2.0-17452.md)                       | 2M    | 4 + 2 |
 | Sodola   | SL-SWTGW0108P   | Yes     | [S1100W-8GT-1SX_73N V1.04](devices/S1100W-8GT-1SX_73N_V1.04.md)                       | 2M    | 8 + 1 |
