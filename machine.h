@@ -164,6 +164,12 @@ struct machine {
 	//   - Fixed-link, linkspeed, use struct fixed_link.
 	struct sds_settings sds_settings[2];
 	uint8_t reset_pin;
+	/* Slide switch that isolates the copper ports from each other, with the SFP+
+	 * cages acting as the shared uplink, while it is closed to ground; GPIO_NA on
+	 * boards without one. Sampled after the startup configuration has been
+	 * replayed and then polled, so it takes effect both at boot and while the
+	 * switch is running. */
+	uint8_t pin_mode_vlan;
 	struct high_leds high_leds;
 	// Defines which led-set (0-3) will be used for given logical port
 	// led-set is physical group of LEDs that can be configured to show different port status combinations (see port_led_set below)
