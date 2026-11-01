@@ -45,9 +45,17 @@
 	#error FRIENDLY_NAME missing
 #endif
 
+/* GPIO of the slide switch that isolates the copper ports (see pin_mode_vlan in
+ * struct machine). A board that has one defines MACHINE_PIN_MODE_VLAN in its PCB
+ * source, next to MACHINE_CHIPSET. */
+#ifndef MACHINE_PIN_MODE_VLAN
+#define MACHINE_PIN_MODE_VLAN GPIO_NA
+#endif
+
 #define MACHINE_COMMON_SETTING \
 	.machine_name = FRIENDLY_NAME, \
-	.isRTL8373 = MACHINE_CHIPSET == RTL8373
+	.isRTL8373 = MACHINE_CHIPSET == RTL8373, \
+	.pin_mode_vlan = MACHINE_PIN_MODE_VLAN
 
 #define MACHINE_CUSTOM_INIT(body) \
     _Pragma("codeseg BANK2") \
