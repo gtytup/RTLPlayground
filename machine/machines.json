@@ -5,6 +5,11 @@
     "pcb": "PCB_SWTG018AS_A_V2_0_1_19649"
   },
   {
+    "machine": "AMPCOM_WAMJHJ_8125MNG",
+    "friendly_name": "Ampcom WAMJHJ-8125MNG",
+    "pcb": "PCB_SWTG018AS_A_V2_0_1_19649"
+  },
+  {
     "machine": "BINARDAT_2G06_04210GSM",
     "friendly_name": "Binardat 2G06-04210GSM",
     "pcb": "20240111"
@@ -130,6 +135,11 @@
     "pcb": "PCB_310S_4T2XT_V1_0_0_22273"
   },
   {
+    "machine": "HORACO_ZX_AFGW_SWTG218ANS_150",
+    "friendly_name": "Horaco ZX-AFGW-SWTG218ANS-150",
+    "pcb": "PCB_AFG_SWTG118ANS_V1_2_17459"
+  },
+  {
     "machine": "HORACO_ZX_SG4T2",
     "friendly_name": "Horaco ZX-SG4T2",
     "pcb": "PCB_SWTG024AS_A_V2_0_1_19650__UNMANAGED"
@@ -213,6 +223,11 @@
     "machine": "LIANGUO_ZX_SWTGW215AS",
     "friendly_name": "Lianguo ZX-SWTGW215AS",
     "pcb": "PCB_SWTG115AS_V2_0_16030"
+  },
+  {
+    "machine": "MERCUSYS_MS108GS_M2",
+    "friendly_name": "Mercusys MS108GS-M2",
+    "pcb": "2030501262"
   },
   {
     "machine": "MOKERLINK_2G040210GSM",
@@ -305,6 +320,11 @@
     "pcb": "PCB_SWTG115AS_V2_1_17443"
   },
   {
+    "machine": "SODOLA_SGT0108S",
+    "friendly_name": "Sodola SGT0108S",
+    "pcb": "25GF_10G_V1_03"
+  },
+  {
     "machine": "STEAMEMO_IG204_V1",
     "friendly_name": "Steamemo IG204 V1",
     "pcb": "PB_2131"
@@ -375,6 +395,11 @@
     "pcb": "S25G2206FP_V1_1"
   },
   {
+    "machine": "YULINCA_2G09110GSMN",
+    "friendly_name": "YuLinca 2G09110GSMN",
+    "pcb": "PCB_SWTG018AS_A_V2_0_1_19649"
+  },
+  {
     "machine": "ZOERAX_HG0402XG",
     "friendly_name": "ZoeRax HG0402XG",
     "pcb": "HG0402XG_V1_1"
@@ -388,6 +413,11 @@
     "machine": "ZX-SWTG024AS",
     "friendly_name": "ZX-SWTG024AS",
     "pcb": "PCB_SWTG024AS_V1_0_16584"
+  },
+  {
+    "machine": "HORACO_ZX_SWTG015AS",
+    "friendly_name": "Horaco ZX-SWTG015AS",
+    "pcb": "PCB_SWTG115AS_V1_0_11639"
   },
   {
     "machine": "SODOLA_SL902_SWTGW218AS",
